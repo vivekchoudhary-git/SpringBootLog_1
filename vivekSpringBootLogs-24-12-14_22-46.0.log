@@ -1,0 +1,3 @@
+24-12-14 22:46:11.117 [http-nio-8080-exec-3] INFO  c.v.controller.HomeRestController - doDivision method has started 
+24-12-14 22:46:11.120 [http-nio-8080-exec-3] INFO  c.v.serviceimpl.CalculateServiceImpl - division method has started 
+24-12-14 22:46:11.120 [http-nio-8080-exec-3] ERROR c.v.controller.HomeRestController - error occuredjava.lang.ArithmeticException: denominator must not be zero 

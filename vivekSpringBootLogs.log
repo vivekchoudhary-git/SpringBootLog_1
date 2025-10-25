@@ -1,0 +1,2 @@
+24-12-14 22:48:26.973 [RMI TCP Connection(125)-127.0.0.1] INFO  o.s.b.a.SpringApplicationAdminMXBeanRegistrar$SpringApplicationAdmin - Application shutdown requested. 
+24-12-14 22:48:27.027 [RMI TCP Connection(125)-127.0.0.1] INFO  o.s.s.c.ThreadPoolTaskExecutor - Shutting down ExecutorService 'applicationTaskExecutor' 

@@ -1,0 +1,17 @@
+24-12-14 20:40:11.889 [Thread-5] INFO  o.s.s.c.ThreadPoolTaskExecutor - Shutting down ExecutorService 'applicationTaskExecutor' 
+24-12-14 20:40:11.998 [restartedMain] INFO  c.v.SpringBootLog1Application - Starting SpringBootLog1Application on DESKTOP-TJOA8C2 with PID 1308 (D:\JAVA\Spring Tool Suite (STS)\STS Workspace 1\SpringBootLog_1\target\classes started by Vivek Choudhary in D:\JAVA\Spring Tool Suite (STS)\STS Workspace 1\SpringBootLog_1) 
+24-12-14 20:40:11.999 [restartedMain] INFO  c.v.SpringBootLog1Application - No active profile set, falling back to default profiles: default 
+24-12-14 20:40:12.470 [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http) 
+24-12-14 20:40:12.472 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"] 
+24-12-14 20:40:12.472 [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat] 
+24-12-14 20:40:12.472 [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.37] 
+24-12-14 20:40:12.531 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext 
+24-12-14 20:40:12.532 [restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 527 ms 
+24-12-14 20:40:12.620 [restartedMain] INFO  o.s.s.c.ThreadPoolTaskExecutor - Initializing ExecutorService 'applicationTaskExecutor' 
+24-12-14 20:40:12.689 [restartedMain] INFO  o.s.b.d.a.OptionalLiveReloadServer - LiveReload server is running on port 35729 
+24-12-14 20:40:12.699 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"] 
+24-12-14 20:40:12.712 [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path '' 
+24-12-14 20:40:12.717 [restartedMain] INFO  c.v.SpringBootLog1Application - Started SpringBootLog1Application in 0.768 seconds (JVM running for 1552.745) 
+24-12-14 20:40:12.719 [restartedMain] INFO  o.s.b.d.a.ConditionEvaluationDeltaLoggingListener - Condition evaluation unchanged 
+24-12-14 20:40:14.975 [RMI TCP Connection(29)-127.0.0.1] INFO  o.s.b.a.SpringApplicationAdminMXBeanRegistrar$SpringApplicationAdmin - Application shutdown requested. 
+24-12-14 20:40:15.002 [RMI TCP Connection(29)-127.0.0.1] INFO  o.s.s.c.ThreadPoolTaskExecutor - Shutting down ExecutorService 'applicationTaskExecutor' 
